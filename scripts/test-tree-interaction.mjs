@@ -89,5 +89,6 @@ console.log('PASS: A held native click keeps its SVG target during layout/resize
 clock=0;const entering=widget(next,{camera:{x:80-p.x,y:210-p.y,z:1},positions:shallow.positions},{anchorId:passer.id,animate:true,expanded:openPasser});
 for(const n of next.nodes)if(!shallow.positions.has(n.id)){assert.equal(entering.state.renderedPositions.get(n.id).x,n.x);assert.equal(entering.state.renderedPositions.get(n.id).y,n.y);}
 entering.camera.destroy();
-const idle=widget(small);const idleWrites=idle.scene.writes;idle.camera.paint();idle.camera.paint();assert.equal(idle.scene.writes,idleWrites);idle.camera.destroy();
+const idle=widget(small);assert.equal(idle.state.camera.x+small.root.x+150,500);assert.equal(idle.state.camera.y+small.root.y,24);const idleWrites=idle.scene.writes;idle.camera.paint();idle.camera.paint();assert.equal(idle.scene.writes,idleWrites);idle.camera.destroy();
+const resized=widget(small,{camera:{x:50,y:40,z:1},viewport:{width:1400,height:620}});assert.equal(resized.state.camera.x,-150);assert.equal(resized.state.camera.y,40);assert.deepEqual(resized.state.viewport,{width:1000,height:620});resized.camera.destroy();
 console.log('PASS: New children never originate on top of their parent; unchanged paints preserve existing SVG elements.');

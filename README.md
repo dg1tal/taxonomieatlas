@@ -347,7 +347,12 @@ als älterer Stand gekennzeichnet.
 
 ## Interaktive Baumdarstellung: Zoom, Orientierung und Bedienung
 
-Der volle Baum behält Layout und Standardansicht. Er verwendet vollständige
+Der volle Baum beginnt oben und verteilt Geschwister waagerecht; die nächsten
+taxonomischen Ebenen liegen darunter. Beim ersten Öffnen steht die Wurzel oben
+in der Mitte. Gespeicherte Kamerapositionen aus der früheren Ausrichtung werden
+zurückgesetzt, während Auswahl und aufgeklappte Zweige erhalten bleiben.
+Bei einer geänderten Fenstergröße bleibt der bisherige Bildmittelpunkt erhalten.
+Der Baum verwendet vollständige
 Karten ab 85 % Zoom, kompakte lesbare Karten ab 50 % und darunter eine
 vereinfachte Übersicht mit priorisierten Fokus-/Auswahlbeschriftungen.
 Drei Prozentpunkte Hysterese verhindern Flackern an den Übergängen. Zoomen
@@ -358,6 +363,9 @@ Teilbaum oder schließen andere Zweige bei erhaltenem Auswahlpfad.
 Strukturelle Änderungen nutzen den Ansichtsverlauf. „Alles aufklappen“ liegt
 unter „Weitere Baumaktionen“. Auswahl, Tastaturfokus und Vorfahrenpfad sind
 unterscheidbar; die Minikarte zeigt auch den Pfad.
+In der grafischen Ansicht führt Pfeil nach unten zum ersten Kind oder öffnet
+es, Pfeil nach oben schließt den Zweig oder führt zum Elternknoten. Links und
+rechts wechseln zwischen Geschwistern.
 
 Im normalen Baum bis 800 px scrollt ein Finger die Seite. Zwei gleichzeitig
 aufgesetzte Finger verschieben/zoomen den Baum; nach Übernahme durch den

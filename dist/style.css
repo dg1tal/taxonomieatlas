@@ -417,3 +417,8 @@ body:has(.search-workspace){overflow-anchor:none}
 @media(max-width:800px){
  :root[data-theme=dark] body:has(.workspace) .branch-expand-controls #open-large-tree{background:#37664c;color:var(--dark-text);border-color:#52795c}
 }
+.graph-node .node-stem{fill:none;stroke:#b1c3a8;stroke-width:1.7;vector-effect:non-scaling-stroke;pointer-events:none}
+.graph-node.on-path .node-stem{stroke:#466d42;stroke-width:2.5}
+:root[data-theme=dark] .graph-node .node-stem{stroke:#6f896d}
+:root[data-theme=dark] .graph-node.on-path .node-stem{stroke:#b6d99d}
+@media(min-width:801px){.mini-map{top:12px;right:12px;bottom:auto;left:auto}}
